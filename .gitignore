@@ -1,0 +1,7 @@
+.env
+session.json
+custom_holidays.json
+bot.log
+__pycache__/
+*.pyc
+venv/
